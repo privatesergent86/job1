@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HR Pulse – Attendance</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body data-page="attendance">
+<div class="app">
+  <nav class="side" id="sidebar"></nav>
+  <main>
+    <div class="top"><h1>Attendance</h1><div class="sub">Clock-in and clock-out records from the biometric devices</div></div>
+    <div class="filters">
+      <label>Employee<input id="q" type="search" placeholder="Search name"></label>
+      <label>Department<select id="dept"><option value="">All</option></select></label>
+      <label>Status<select id="st"><option value="">All</option><option value="present">On time</option><option value="late">Late</option><option value="missing">Missing clock-out</option><option value="absent">Absent</option></select></label>
+      <label>From<input id="from" type="date"></label>
+      <label>To<input id="to" type="date"></label>
+      <button class="btn" id="reset" type="button">Reset</button>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Employee</th><th>Department</th><th>Clock in</th><th>Clock out</th><th>Hours</th><th>Status</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </main>
+</div>
+<script src="js/config.js"></script>
+<script src="js/mock-data.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/attendance.js"></script>
+</body>
+</html>
